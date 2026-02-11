@@ -1,0 +1,10 @@
+[project]
+name = "asteroids"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pygame==2.6.1",
+]
+init-hook="import sys, os; ve_dir = os.environ.get('VIRTUAL_ENV'); ve_dir and sys.path.insert(0, ve_dir); exec(open(os.path.join(ve_dir, 'bin', 'activate_this.py')).read(), dict(__file__=os.path.join(ve_dir, 'bin', 'activate_this.py')))"
